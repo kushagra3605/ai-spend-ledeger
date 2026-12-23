@@ -1,0 +1,29 @@
+:root {
+  --color-paper: #f2f4f5;
+  --color-surface: #ffffff;
+  --color-ink: #1a2230;
+  --color-ink-soft: #566072;
+  --color-rule: #dce1e6;
+  --color-rule-strong: #c3cad3;
+  --color-accent: #0b6b5d;
+  --color-accent-hover: #095a4e;
+  --color-accent-on: #ffffff;
+  --color-warn: #a8421c;
+  --color-warn-wash: #fbede6;
+  --color-caution: #8a5a00;
+  --color-focus: #1f5fbf;
+  --color-footer-text: #c9d0da;
+
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 2.25rem;
+  --text-display: 3rem;
+
+  --radius: 6px;
+  --container: 1080px;
+  --header-height: 64px;
+}

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Spend Ledger: know what your AI tools cost before they renew</title>
+    <meta name="description" content="A free, private tracker for your AI subscriptions. See monthly and yearly spend, catch renewals early, and flag the tools you no longer use." />
+    <meta name="theme-color" content="#F2F4F5" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:wght@400;500&display=swap"
+    />
+
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to the content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="#top" aria-label="AI Spend Ledger, back to top">
+          <img src="assets/favicon.svg" alt="" width="28" height="28" />
+          <span>AI Spend Ledger</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#how-it-works" class="site-nav__link">How it works</a>
+          <a href="#faq" class="site-nav__link">Questions</a>
+          <a href="tracker.html" class="button button--primary">Open the tracker</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <h1 class="hero__title">
+              Know what your AI tools cost <span class="hero__underline">before they renew.</span>
+            </h1>
+            <p class="hero__lede">
+              Chat assistants, image generators, coding helpers. The subscriptions pile up quietly. List them once,
+              see the real monthly and yearly total, and spot the ones you've stopped using.
+            </p>
+            <div class="hero__actions">
+              <a href="tracker.html" class="button button--primary button--large">Start tracking</a>
+              <a href="#how-it-works" class="button button--large">See how it works</a>
+            </div>
+            <ul class="hero__facts">
+              <li>Free, no account</li>
+              <li>Stays in your browser</li>
+              <li>Export to CSV any time</li>
+            </ul>
+          </div>
+
+          <aside class="slip" id="slip" aria-label="Live preview of your ledger"></aside>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section class="section section--surface" id="how-it-works" aria-labelledby="how-heading">
+        <div class="container">
+          <h2 class="section__title" id="how-heading">Three steps, about two minutes</h2>
+          <ol class="steps">
+            <li class="steps__item">
+              <span class="steps__number" aria-hidden="true">1</span>
+              <h3 class="steps__title">List what you pay for</h3>
+              <p class="steps__text">
+                Add each tool with its price, billing cycle and next renewal date. Yearly plans are converted to a
+                monthly figure so everything compares fairly.
+              </p>
+            </li>
+            <li class="steps__item">
+              <span class="steps__number" aria-hidden="true">2</span>
+              <h3 class="steps__title">Mark what you don't use</h3>
+              <p class="steps__text">
+                Switch a tool to idle when you've stopped reaching for it. The ledger totals what those tools cost you
+                every month.
+              </p>
+            </li>
+            <li class="steps__item">
+              <span class="steps__number" aria-hidden="true">3</span>
+              <h3 class="steps__title">Cancel before it renews</h3>
+              <p class="steps__text">
+                Renewal countdowns highlight anything due within a week, so you can decide while there's still time to
+                act.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- What's inside -->
+      <section class="section" id="features" aria-labelledby="features-heading">
+        <div class="container features">
+          <div class="features__intro">
+            <h2 class="section__title" id="features-heading">What's in the ledger</h2>
+            <p class="section__lede">
+              Everything runs on the list you enter, so every number on the page is one you can trace back to a
+              subscription.
+            </p>
+            <a href="tracker.html" class="button features__button">Open the tracker</a>
+          </div>
+          <ul class="features__list">
+            <li class="features__item">
+              <h3 class="features__title">Monthly and yearly totals</h3>
+              <p>One figure for what you spend now and one for the year ahead. Yearly plans are spread across twelve months.</p>
+            </li>
+            <li class="features__item">
+              <h3 class="features__title">Spend by category</h3>
+              <p>See whether assistants, image tools or coding helpers take the biggest share of the bill.</p>
+            </li>
+            <li class="features__item">
+              <h3 class="features__title">Renewal countdowns</h3>
+              <p>Every tool shows how many days are left, with a warning once a renewal is a week away.</p>
+            </li>
+            <li class="features__item">
+              <h3 class="features__title">An idle flag with a price</h3>
+              <p>Mark what you've stopped using and see its cost as a separate total.</p>
+            </li>
+            <li class="features__item">
+              <h3 class="features__title">Export and keep it private</h3>
+              <p>Download the list as a CSV for a spreadsheet or a backup. Nothing leaves your browser.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section section--surface" id="faq" aria-labelledby="faq-heading">
+        <div class="container faq">
+          <div class="faq__intro">
+            <h2 class="section__title" id="faq-heading">Questions</h2>
+            <p class="section__lede">Short answers about how the tracker works and what it does with your data.</p>
+          </div>
+          <div class="faq__list">
+            <details class="faq__item">
+              <summary>Where is my data stored?</summary>
+              <p>
+                Only in this browser, using local storage. Nothing is sent to a server, and there's no account. Clearing
+                your site data or switching browsers starts you with an empty ledger, so export a CSV if you want a
+                backup.
+              </p>
+            </details>
+            <details class="faq__item">
+              <summary>Does it connect to my accounts or card?</summary>
+              <p>
+                No. You enter each subscription yourself, which is why it can stay private. The trade-off is that you
+                update prices and dates by hand.
+              </p>
+            </details>
+            <details class="faq__item">
+              <summary>How are yearly plans counted?</summary>
+              <p>
+                A yearly price is divided by twelve to get its monthly equivalent. That figure feeds the monthly total,
+                the category breakdown and the idle total. The yearly total is simply the monthly total times twelve.
+              </p>
+            </details>
+            <details class="faq__item">
+              <summary>What does "idle" mean?</summary>
+              <p>
+                It's your own flag for a tool you're paying for but not using. Idle tools don't change any totals. They
+                add up separately so you can see what they cost.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__main">
+          <div class="site-footer__brand-block">
+            <a class="site-footer__brand" href="index.html" aria-label="AI Spend Ledger, home">
+              <img src="assets/favicon.svg" alt="" width="30" height="30" />
+              <span>AI Spend Ledger</span>
+            </a>
+            <p class="site-footer__tagline">A clearer view of what your AI tools cost.</p>
+          </div>
+
+          <nav class="site-footer__nav" aria-label="Footer">
+            <div class="site-footer__group">
+              <p class="site-footer__heading">Explore</p>
+              <a class="site-footer__link" href="#how-it-works">How it works</a>
+              <a class="site-footer__link" href="tracker.html">Your ledger</a>
+              <a class="site-footer__link" href="#faq">Questions</a>
+            </div>
+            <div class="site-footer__group">
+              <p class="site-footer__heading">Your data</p>
+              <p class="site-footer__detail">Stored locally in this browser</p>
+              <p class="site-footer__detail">No account or server required</p>
+            </div>
+          </nav>
+        </div>
+
+        <div class="site-footer__bottom">
+          <p>&copy; 2026 AI Spend Ledger &middot; Kushagra Gautam &middot; BCA</p>
+          <a class="site-footer__back" href="#top">
+            Back to top
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 11V3M3.5 6.5 7 3l3.5 3.5" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/lib/h.js"></script>
+    <script src="js/lib/dates.js"></script>
+    <script src="js/lib/money.js"></script>
+    <script src="js/lib/calc.js"></script>
+    <script src="js/data/seed.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/components/slip.js"></script>
+    <script src="js/pages/home.js"></script>
+  </body>
+</html>
